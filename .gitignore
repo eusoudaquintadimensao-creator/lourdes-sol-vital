@@ -5,3 +5,6 @@ audio/*.log
 ref/
 *.log
 .dev.vars
+screens-e2e-live/
+screens-local-backup/
+tests/e2e-live.mjs

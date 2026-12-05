@@ -1,6 +1,7 @@
 {
   // Lourdes Sol Vital — pronto para publicar numa conta Cloudflare NOVA (não usar a conta conhecimento-solar).
-  // Publicar: npx wrangler login (com a conta nova) && npm run deploy
+  // Publicar na conta nova (não usar conhecimento-solar): CLOUDFLARE_API_TOKEN e CLOUDFLARE_ACCOUNT_ID && npm run deploy
+  // URL: https://lourdes-sol-vital.mestresolar.workers.dev
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "lourdes-sol-vital",
   "main": "src/worker.js",

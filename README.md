@@ -1,5 +1,7 @@
 # Lourdes Sol Vital — a mesa que chega aos 100
 
+**No ar:** https://lourdes-sol-vital.mestresolar.workers.dev
+
 PWA de educação alimentar. É a evolução do **Sol Vital** e leva a marca da **Lourdes**: a mensageira de confiança agora cuida da mesa. Usa a proporção áurea (φ = 1,618), o prato clínico 2 : 1 : 1, a nota de 0 a 100 de cada alimento e a Aurora, uma IA que conversa com base no banco.
 
 > Conteúdo educativo. Não é consulta, não troca remédio e não promete chegar aos 100.
@@ -35,8 +37,13 @@ npx wrangler dev -c wrangler.local.jsonc --local --port 8799 --ip 127.0.0.1
 npm test         # 15 testes de unidade + 47 testes e2e (o e2e precisa do servidor em 8799)
 ```
 
-## Publicar (conta Cloudflare nova)
-1. `npx wrangler logout`, depois `npx wrangler login` com a **conta nova**.
-2. Confira com `npx wrangler whoami`. O Workers AI já vem ativo no plano gratuito.
-3. Rode `npm run deploy`. O app fica em `https://lourdes-sol-vital.<subdominio>.workers.dev`.
-4. Domínio próprio (opcional): adicione `routes` no `wrangler.jsonc`.
+## Publicar
+O app já está no ar em https://lourdes-sol-vital.mestresolar.workers.dev (conta Cloudflare *Mestresolar.portal@gmail.com's Account*, subdomínio `mestresolar.workers.dev`). Não usar a conta conhecimento-solar.
+
+Para republicar, na pasta do projeto, com um token da conta nova (Edit Cloudflare Workers) e o account id:
+
+```bash
+CLOUDFLARE_API_TOKEN=… CLOUDFLARE_ACCOUNT_ID=… npm run deploy
+```
+
+O Workers AI já vem ativo no plano gratuito. Domínio próprio (opcional): adicione `routes` no `wrangler.jsonc`.
