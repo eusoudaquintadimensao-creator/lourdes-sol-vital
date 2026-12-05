@@ -1,0 +1,7 @@
+{
+  // Testes locais SEM Workers AI (não toca em nenhuma conta): o app usa a reserva offline do banco.
+  "name": "lourdes-sol-vital-local",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-20",
+  "assets": { "directory": "./public", "binding": "ASSETS", "run_worker_first": ["/api/*"] }
+}

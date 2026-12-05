@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-rotulo.mp3",
+ "frases": [
+  {
+   "id": "dica-rotulo-01",
+   "t": "Na frente da embalagem, a lupa preta avisa alto em açúcar adicionado, gordura saturada ou sódio."
+  },
+  {
+   "id": "dica-rotulo-02",
+   "t": "E na lista de ingredientes, o primeiro item é o que tem mais."
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-fruta.mp3",
+ "frases": [
+  {
+   "id": "dica-fruta-01",
+   "t": "Prefira a fruta inteira ao suco."
+  },
+  {
+   "id": "dica-fruta-02",
+   "t": "A fibra fica, a fome diminui e o açúcar entra mais devagar."
+  }
+ ]
+}

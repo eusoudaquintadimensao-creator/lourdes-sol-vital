@@ -1,0 +1,7 @@
+node_modules/
+.wrangler/
+audio/cache/
+audio/*.log
+ref/
+*.log
+.dev.vars

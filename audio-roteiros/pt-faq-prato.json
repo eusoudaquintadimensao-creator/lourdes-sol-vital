@@ -1,0 +1,26 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-prato.mp3",
+ "frases": [
+  {
+   "id": "faq-prato-01",
+   "t": "Divida o prato em quatro partes."
+  },
+  {
+   "id": "faq-prato-02",
+   "t": "Duas partes de hortaliças, como salada e legumes."
+  },
+  {
+   "id": "faq-prato-03",
+   "t": "Uma parte de proteína, como feijão, ovo, peixe ou frango."
+  },
+  {
+   "id": "faq-prato-04",
+   "t": "E uma parte de arroz integral, mandioca, batata ou outro grão."
+  },
+  {
+   "id": "faq-prato-05",
+   "t": "Fruta de sobremesa e água para beber."
+  }
+ ]
+}

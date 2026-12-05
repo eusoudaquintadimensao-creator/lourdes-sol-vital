@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-cozinhar.mp3",
+ "frases": [
+  {
+   "id": "dica-cozinhar-01",
+   "t": "Cozinhar é um ato de saúde."
+  },
+  {
+   "id": "dica-cozinhar-02",
+   "t": "Quem cozinha escolhe o sal, o óleo e o açúcar."
+  },
+  {
+   "id": "dica-cozinhar-03",
+   "t": "Comece com receitas simples e chame alguém para cozinhar junto."
+  }
+ ]
+}

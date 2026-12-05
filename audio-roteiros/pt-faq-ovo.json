@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-ovo.mp3",
+ "frases": [
+  {
+   "id": "faq-ovo-01",
+   "t": "O ovo é um alimento in natura, com proteína de ótima qualidade, vitaminas e minerais."
+  },
+  {
+   "id": "faq-ovo-02",
+   "t": "Para a maioria das pessoas saudáveis, um ovo por dia cabe numa alimentação equilibrada."
+  },
+  {
+   "id": "faq-ovo-03",
+   "t": "Prefira cozido ou mexido com pouco óleo."
+  }
+ ]
+}

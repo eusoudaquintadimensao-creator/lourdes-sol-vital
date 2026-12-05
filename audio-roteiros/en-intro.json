@@ -1,0 +1,30 @@
+{
+ "lang": "en",
+ "saida": "/workspace/sol-vital/public/voz/en/intro.mp3",
+ "frases": [
+  {
+   "id": "intro-01",
+   "t": "Hello, I am Aurora, the voice of Lourdes Sol Vital."
+  },
+  {
+   "id": "intro-02",
+   "t": "Here the table is made of real food."
+  },
+  {
+   "id": "intro-03",
+   "t": "Half the plate vegetables, a quarter protein and a quarter whole grains."
+  },
+  {
+   "id": "intro-04",
+   "t": "I will help you explore almost six hundred foods from the Brazilian food composition table, play games, read labels and talk about what you eat."
+  },
+  {
+   "id": "intro-05",
+   "t": "This is education, not medical advice."
+  },
+  {
+   "id": "intro-06",
+   "t": "Shall we begin?"
+  }
+ ]
+}

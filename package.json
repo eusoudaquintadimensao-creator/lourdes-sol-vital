@@ -1,0 +1,18 @@
+{
+  "name": "lourdes-sol-vital",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Lourdes Sol Vital — PWA de alimentação com IA (Aurora), jogos de aprendizado e banco TACO/USDA.",
+  "scripts": {
+    "dados": "python3 tools/montar_banco.py && python3 tools/conteudo.py",
+    "build": "node tools/build.mjs",
+    "dev": "wrangler dev --local --port 8787",
+    "test": "node --test tests/unit/*.test.mjs && node tests/e2e.mjs",
+    "deploy": "node tools/build.mjs && wrangler deploy"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^26.0.0",
+    "wrangler": "^4.171.0"
+  }
+}

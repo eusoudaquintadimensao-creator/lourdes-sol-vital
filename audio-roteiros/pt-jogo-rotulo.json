@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-rotulo.mp3",
+ "frases": [
+  {
+   "id": "jogo-rotulo-01",
+   "t": "Detetive de rótulo."
+  },
+  {
+   "id": "jogo-rotulo-02",
+   "t": "Leia a tabela nutricional e descubra se o produto precisa da lupa preta de alto em açúcar, gordura saturada ou sódio, pelas regras da Anvisa."
+  }
+ ]
+}

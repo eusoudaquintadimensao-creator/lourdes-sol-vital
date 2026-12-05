@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-companhia.mp3",
+ "frases": [
+  {
+   "id": "dica-companhia-01",
+   "t": "Coma com atenção, em horários regulares e, sempre que puder, em companhia."
+  },
+  {
+   "id": "dica-companhia-02",
+   "t": "Comer na frente da tela faz a gente comer mais sem perceber."
+  }
+ ]
+}

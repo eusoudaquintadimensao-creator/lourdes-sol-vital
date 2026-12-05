@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-acucar.mp3",
+ "frases": [
+  {
+   "id": "faq-acucar-01",
+   "t": "A Organização Mundial da Saúde recomenda manter os açúcares livres abaixo de dez por cento das calorias do dia e, de preferência, abaixo de cinco por cento."
+  },
+  {
+   "id": "faq-acucar-02",
+   "t": "Numa dieta de duas mil calorias, isso dá cerca de vinte e cinco gramas, umas seis colheres de chá."
+  }
+ ]
+}

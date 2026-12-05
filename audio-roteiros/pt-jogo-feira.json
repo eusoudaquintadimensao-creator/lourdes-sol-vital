@@ -1,0 +1,22 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-feira.mp3",
+ "frases": [
+  {
+   "id": "jogo-feira-01",
+   "t": "Carrinho da feira."
+  },
+  {
+   "id": "jogo-feira-02",
+   "t": "Você tem dez vagas no carrinho."
+  },
+  {
+   "id": "jogo-feira-03",
+   "t": "Escolha alimentos para a semana e veja a nota da sua compra."
+  },
+  {
+   "id": "jogo-feira-04",
+   "t": "Comida de verdade sobe a nota, ultraprocessado derruba."
+  }
+ ]
+}

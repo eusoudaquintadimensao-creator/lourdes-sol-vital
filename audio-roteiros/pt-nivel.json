@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/nivel.mp3",
+ "frases": [
+  {
+   "id": "nivel-01",
+   "t": "Parabéns!"
+  },
+  {
+   "id": "nivel-02",
+   "t": "Você subiu de nível."
+  },
+  {
+   "id": "nivel-03",
+   "t": "A sua mesa agradece."
+  }
+ ]
+}

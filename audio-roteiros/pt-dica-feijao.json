@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-feijao.mp3",
+ "frases": [
+  {
+   "id": "dica-feijao-01",
+   "t": "Arroz com feijão é uma dupla de ouro: as proteínas dos dois se completam, e o feijão traz fibra e ferro."
+  },
+  {
+   "id": "dica-feijao-02",
+   "t": "Feijão quase todo dia é um hábito de quem vive muito."
+  }
+ ]
+}

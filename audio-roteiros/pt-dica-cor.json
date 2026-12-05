@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-cor.mp3",
+ "frases": [
+  {
+   "id": "dica-cor-01",
+   "t": "Quanto mais cores no prato, mais variedade de nutrientes."
+  },
+  {
+   "id": "dica-cor-02",
+   "t": "Verde escuro, laranja, roxo e vermelho: cada cor traz compostos diferentes."
+  }
+ ]
+}

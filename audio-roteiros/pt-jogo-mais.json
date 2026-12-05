@@ -1,0 +1,22 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-mais.mp3",
+ "frases": [
+  {
+   "id": "jogo-mais-01",
+   "t": "Quem tem mais?"
+  },
+  {
+   "id": "jogo-mais-02",
+   "t": "Eu mostro dois ou três alimentos e um nutriente, como fibra, potássio ou ferro."
+  },
+  {
+   "id": "jogo-mais-03",
+   "t": "Escolha o mais rico."
+  },
+  {
+   "id": "jogo-mais-04",
+   "t": "Os números vêm da Tabela TACO, da Unicamp."
+  }
+ ]
+}

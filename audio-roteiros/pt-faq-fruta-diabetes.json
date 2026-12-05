@@ -1,0 +1,22 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-fruta-diabetes.mp3",
+ "frases": [
+  {
+   "id": "faq-fruta-diabetes-01",
+   "t": "Quem tem diabetes pode comer fruta, sim."
+  },
+  {
+   "id": "faq-fruta-diabetes-02",
+   "t": "Prefira a fruta inteira, em porções, e de preferência junto com uma refeição ou com uma fonte de fibra ou proteína."
+  },
+  {
+   "id": "faq-fruta-diabetes-03",
+   "t": "O suco, mesmo natural, sobe a glicose mais rápido."
+  },
+  {
+   "id": "faq-fruta-diabetes-04",
+   "t": "Converse com sua equipe de saúde sobre as quantidades."
+  }
+ ]
+}

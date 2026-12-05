@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-nova.mp3",
+ "frases": [
+  {
+   "id": "jogo-nova-01",
+   "t": "Natural ou ultraprocessado?"
+  },
+  {
+   "id": "jogo-nova-02",
+   "t": "Separe cada alimento no grupo certo da classificação NOVA, a mesma usada no Guia Alimentar para a População Brasileira."
+  },
+  {
+   "id": "jogo-nova-03",
+   "t": "Descasque mais, desembale menos."
+  }
+ ]
+}

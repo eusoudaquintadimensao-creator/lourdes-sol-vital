@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-acucar.mp3",
+ "frases": [
+  {
+   "id": "dica-acucar-01",
+   "t": "Uma lata de refrigerante tem perto de trinta e sete gramas de açúcar."
+  },
+  {
+   "id": "dica-acucar-02",
+   "t": "A Organização Mundial da Saúde sugere, de preferência, ficar abaixo de vinte e cinco gramas de açúcar livre no dia inteiro."
+  }
+ ]
+}

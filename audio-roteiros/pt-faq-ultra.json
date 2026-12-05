@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-ultra.mp3",
+ "frases": [
+  {
+   "id": "faq-ultra-01",
+   "t": "Ultraprocessados são formulações industriais feitas principalmente de substâncias extraídas de alimentos ou criadas em laboratório, com aditivos como corantes, aromatizantes e emulsificantes."
+  },
+  {
+   "id": "faq-ultra-02",
+   "t": "Exemplos: refrigerante, biscoito recheado, salgadinho de pacote, macarrão instantâneo e embutidos."
+  },
+  {
+   "id": "faq-ultra-03",
+   "t": "O Guia Alimentar recomenda evitar."
+  }
+ ]
+}

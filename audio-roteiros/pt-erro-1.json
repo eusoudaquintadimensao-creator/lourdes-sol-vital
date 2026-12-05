@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/erro-1.mp3",
+ "frases": [
+  {
+   "id": "erro-1-01",
+   "t": "Quase!"
+  },
+  {
+   "id": "erro-1-02",
+   "t": "Veja a explicação e tente a próxima."
+  }
+ ]
+}

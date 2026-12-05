@@ -1,0 +1,10 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-regra.mp3",
+ "frases": [
+  {
+   "id": "dica-regra-01",
+   "t": "A regra de ouro do Guia Alimentar é simples: prefira sempre alimentos in natura ou minimamente processados e preparações culinárias a alimentos ultraprocessados."
+  }
+ ]
+}

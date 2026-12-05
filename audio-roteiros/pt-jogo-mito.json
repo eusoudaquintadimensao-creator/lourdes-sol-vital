@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-mito.mp3",
+ "frases": [
+  {
+   "id": "jogo-mito-01",
+   "t": "Verdade ou mito?"
+  },
+  {
+   "id": "jogo-mito-02",
+   "t": "Eu leio uma frase sobre comida e você decide."
+  },
+  {
+   "id": "jogo-mito-03",
+   "t": "Depois de cada resposta, eu mostro a explicação e a fonte."
+  }
+ ]
+}

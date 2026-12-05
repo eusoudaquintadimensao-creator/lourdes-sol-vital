@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-agua.mp3",
+ "frases": [
+  {
+   "id": "dica-agua-01",
+   "t": "Água é a melhor bebida."
+  },
+  {
+   "id": "dica-agua-02",
+   "t": "Suco de caixinha, refrigerante e energético entram como açúcar líquido, que não enche e soma calorias."
+  }
+ ]
+}

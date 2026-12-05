@@ -1,0 +1,10 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/dica-sal.mp3",
+ "frases": [
+  {
+   "id": "dica-sal-01",
+   "t": "O teto de sal é de cinco gramas por dia, mais ou menos uma colher de chá, contando o que já vem no pão, no caldo pronto e no embutido."
+  }
+ ]
+}

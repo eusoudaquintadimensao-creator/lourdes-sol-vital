@@ -1,0 +1,30 @@
+{
+ "lang": "es",
+ "saida": "/workspace/sol-vital/public/voz/es/intro.mp3",
+ "frases": [
+  {
+   "id": "intro-01",
+   "t": "Hola, soy Aurora, la voz de Lourdes Sol Vital."
+  },
+  {
+   "id": "intro-02",
+   "t": "Aquí la mesa está hecha de comida de verdad."
+  },
+  {
+   "id": "intro-03",
+   "t": "La mitad del plato con verduras, un cuarto con proteína y un cuarto con cereal integral."
+  },
+  {
+   "id": "intro-04",
+   "t": "Te voy a ayudar a conocer casi seiscientos alimentos de la tabla brasileña, jugar, leer etiquetas y conversar sobre lo que comes."
+  },
+  {
+   "id": "intro-05",
+   "t": "Es educación, no es una consulta."
+  },
+  {
+   "id": "intro-06",
+   "t": "¿Empezamos?"
+  }
+ ]
+}

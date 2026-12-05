@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-sal.mp3",
+ "frases": [
+  {
+   "id": "faq-sal-01",
+   "t": "A recomendação da Organização Mundial da Saúde é menos de cinco gramas de sal por dia."
+  },
+  {
+   "id": "faq-sal-02",
+   "t": "A maior parte do sal vem de alimentos prontos e embutidos, não do saleiro."
+  },
+  {
+   "id": "faq-sal-03",
+   "t": "Ervas, alho, cebola e limão dão sabor sem sal."
+  }
+ ]
+}

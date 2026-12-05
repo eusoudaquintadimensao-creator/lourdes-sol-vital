@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/faq-adocante.mp3",
+ "frases": [
+  {
+   "id": "faq-adocante-01",
+   "t": "Em dois mil e vinte e três, a Organização Mundial da Saúde recomendou não usar adoçantes para controlar o peso."
+  },
+  {
+   "id": "faq-adocante-02",
+   "t": "O melhor caminho é ir reduzindo o gosto doce aos poucos."
+  },
+  {
+   "id": "faq-adocante-03",
+   "t": "Quem tem diabetes deve seguir a orientação da sua equipe de saúde."
+  }
+ ]
+}

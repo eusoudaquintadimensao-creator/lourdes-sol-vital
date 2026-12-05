@@ -1,0 +1,18 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/jogo-prato.mp3",
+ "frases": [
+  {
+   "id": "jogo-prato-01",
+   "t": "Monte o prato áureo."
+  },
+  {
+   "id": "jogo-prato-02",
+   "t": "Toque em cada alimento e coloque no setor certo: metade hortaliças, um quarto proteína e um quarto grão ou tubérculo."
+  },
+  {
+   "id": "jogo-prato-03",
+   "t": "Quanto mais perto da proporção dois, um, um, mais estrelas você ganha."
+  }
+ ]
+}

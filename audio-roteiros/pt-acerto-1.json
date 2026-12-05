@@ -1,0 +1,14 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/acerto-1.mp3",
+ "frases": [
+  {
+   "id": "acerto-1-01",
+   "t": "Muito bem!"
+  },
+  {
+   "id": "acerto-1-02",
+   "t": "Acertou."
+  }
+ ]
+}

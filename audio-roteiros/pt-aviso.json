@@ -1,0 +1,22 @@
+{
+ "lang": "pt",
+ "saida": "/workspace/sol-vital/public/voz/pt/aviso.mp3",
+ "frases": [
+  {
+   "id": "aviso-01",
+   "t": "Lembre: este aplicativo é educativo e não substitui consulta."
+  },
+  {
+   "id": "aviso-02",
+   "t": "Gravidez, doença nos rins, uso de varfarina e insulina mudam as regras."
+  },
+  {
+   "id": "aviso-03",
+   "t": "Em emergência, ligue um nove dois."
+  },
+  {
+   "id": "aviso-04",
+   "t": "Se precisar conversar, o CVV atende no um oito oito."
+  }
+ ]
+}
