@@ -56,8 +56,10 @@ export async function chat(req, env) {
   const txt = await req.text(); if (txt.length > 16000) return json({ erro: 'pedido' }, 413);
   let b; try { b = JSON.parse(txt); } catch { return json({ erro: 'pedido' }, 400); }
   if (!b || !Array.isArray(b.mensagens)) return json({ erro: 'pedido' }, 400);
-  const msgs = b.mensagens.slice(-10).filter((m) => m && (m.role === 'user' || m.role === 'assistant') && typeof m.content === 'string')
-    .map((m) => ({ role: m.role, content: limpa(m.content).slice(0, 1200) })).filter((m) => m.content);
+  // Segurança (auditoria 30/12/2026): falas de "assistant" vindas do navegador não são confiáveis (podem ser forjadas
+  // para mudar o comportamento da Aurora). Do histórico do aparelho, só entram as falas da própria pessoa.
+  const msgs = b.mensagens.slice(-10).filter((m) => m && m.role === 'user' && typeof m.content === 'string')
+    .map((m) => ({ role: 'user', content: limpa(m.content).slice(0, 1200) })).filter((m) => m.content).slice(-6);
   if (!msgs.length || msgs[msgs.length - 1].role !== 'user') return json({ erro: 'pedido' }, 400);
   const idioma = ['pt', 'en', 'es'].includes(b.idioma) ? b.idioma : 'pt';
   const ultima = msgs[msgs.length - 1].content, rk = risco(ultima);
